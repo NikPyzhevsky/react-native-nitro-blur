@@ -1,6 +1,6 @@
 {
   "name": "react-native-nitro-blur",
-  "version": "0.0.1",
+  "version": "0.0.5",
   "description": "react-native-nitro-blur",
   "main": "lib/index",
   "module": "lib/index",
@@ -34,7 +34,7 @@
     "lint": "eslint \"**/*.{js,ts,tsx}\" --fix",
     "lint-ci": "eslint \"**/*.{js,ts,tsx}\" -f @jamesacarr/github-actions",
     "typescript": "tsc",
-    "specs": "tsc && nitro-codegen --logLevel=\"debug\""
+    "specs": "tsc && nitrogen src"
   },
   "keywords": [
     "react-native",
@@ -54,24 +54,23 @@
     "registry": "https://registry.npmjs.org/"
   },
   "devDependencies": {
-    "@react-native/eslint-config": "0.81.1",
+    "@react-native/eslint-config": "0.87.1",
     "@types/jest": "^29.5.12",
-    "@types/react": "^19.0.6",
+    "@types/react": "^19.2.0",
     "eslint": "^8.57.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.2.1",
-    "nitro-codegen": "*",
-    "nitrogen": "^0.29.4",
+    "nitrogen": "^0.37.1",
     "prettier": "^3.3.3",
-    "react": "19.1.0",
-    "react-native": "0.81.1",
-    "react-native-nitro-modules": "*",
+    "react": "19.2.3",
+    "react-native": "0.87.1",
+    "react-native-nitro-modules": "^0.37.1",
     "typescript": "^5.8.3"
   },
   "peerDependencies": {
     "react": "*",
     "react-native": "*",
-    "react-native-nitro-modules": "*"
+    "react-native-nitro-modules": ">=0.37.0"
   },
   "eslintConfig": {
     "root": true,

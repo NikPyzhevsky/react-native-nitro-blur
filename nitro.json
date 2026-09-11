@@ -14,8 +14,14 @@
   },
   "autolinking": {
     "BlurView": {
-      "kotlin": "HybridBlurView",
-      "swift": "HybridBlurView"
+      "ios": {
+        "language": "swift",
+        "implementationClassName": "HybridBlurView"
+      },
+      "android": {
+        "language": "kotlin",
+        "implementationClassName": "HybridBlurView"
+      }
     }
   },
   "ignorePaths": [
